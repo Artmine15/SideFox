@@ -2,6 +2,20 @@
     
     .logo-and-wordmark {
         position: fixed !important;
+        top: 30px !important;
+        left: 25px !important;
+        
+        display: flex !important;
+        align-items: center !important;
+        justify-content: center !important;
+        
+        margin: 0 !important;
+        padding: 0 !important;
+    }
+
+    /*
+    .logo-and-wordmark {
+        position: fixed !important;
         top: 50% !important;
         left: 50% !important;
         transform: translate(-50%, -50%) !important;
@@ -13,6 +27,7 @@
         margin: 0 !important;
         padding: 0 !important;
     }
+    */
 
     .wallpaper-attribution,
     .search-inner-wrapper, 
