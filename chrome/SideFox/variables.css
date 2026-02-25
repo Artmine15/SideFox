@@ -1,0 +1,11 @@
+:root {
+  --sidebar-width: 280px;
+
+  --general-rounding: 8px;
+  --viewport-rounding: var(--general-rounding);
+  
+  --divider-color: rgb(66, 65, 77);
+  --divider-width: 1px;
+
+  --main-bg-color: rgb(28, 27, 34);
+}

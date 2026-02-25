@@ -1,0 +1,25 @@
+/*
+@media (-moz-bool-pref: "fox.viewport.rounding.enabled") {
+    .browserStack {
+        border-radius: 25px !important;
+        border: var(--divider-width, 2px) solid red !important;
+        overflow: hidden !important;
+        background-color: transparent !important;
+    }
+
+    .browserContainer {
+        background-color: var(--main-bg-color) !important;
+    }
+}
+    */
+
+.browserStack {
+    border-radius: var(--viewport-rounding) !important;
+    border: var(--divider-width) solid var(--divider-color) !important;
+    overflow: hidden !important;
+    background-color: transparent !important;
+}
+
+.browserContainer {
+    background-color: var(--main-bg-color) !important;
+}

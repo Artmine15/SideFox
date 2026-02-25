@@ -1,0 +1,10 @@
+:root {
+    --theme-tabs-height: 36px;
+    --theme-general-margin: 4px;
+    --theme-tabs-indent: 18px;
+    --theme-nav-btn-width: 32px;
+    --theme-nav-btn-height: 32px;
+
+    --theme-frame-bg: var(--main-bg-color);
+    --theme-toolbar-bg: rgb(44, 43, 50);
+}

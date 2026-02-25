@@ -1,0 +1,39 @@
+#TabsToolbar {
+  display: none !important;
+  pointer-events: none !important;
+}
+
+#nav-bar {
+  margin-left: var(--sidebar-width) !important;
+  margin-right: 138px !important;
+  background: transparent !important;
+  border: none !important;
+}
+
+.titlebar-buttonbox-container {
+  display: block !important;
+  position: fixed !important;
+  top: 0 !important;
+  right: 0 !important;
+  height: 40px !important;
+  z-index: 10 !important;
+  pointer-events: auto !important;
+}
+
+.titlebar-button {
+  height: 40px !important;
+}
+
+#main-window {
+  --tab-min-height: 0px !important;
+}
+/*
+#navigator-toolbox {
+  border-bottom: var(--divider-width) solid var(--divider-color) !important;
+  box-shadow: none !important;
+}
+*/
+#navigator-toolbox {
+  border-bottom: 0 !important;
+  box-shadow: none !important;
+}

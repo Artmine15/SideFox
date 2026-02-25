@@ -1,0 +1,23 @@
+@-moz-document url('about:newtab'), url('about:home') {
+    
+    .logo-and-wordmark {
+        position: fixed !important;
+        top: 50% !important;
+        left: 50% !important;
+        transform: translate(-50%, -50%) !important;
+        
+        display: flex !important;
+        align-items: center !important;
+        justify-content: center !important;
+        
+        margin: 0 !important;
+        padding: 0 !important;
+    }
+
+    .wallpaper-attribution,
+    .search-inner-wrapper, 
+    .search-form,
+    .search-handoff-button {
+        display: none !important;
+    }
+}
