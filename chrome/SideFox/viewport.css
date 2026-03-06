@@ -13,13 +13,16 @@
 }
     */
 
-.browserStack {
-    border-radius: var(--viewport-rounding) !important;
-    border: var(--divider-width) solid var(--divider-color) !important;
-    overflow: hidden !important;
-    background-color: transparent !important;
-}
+#main-window:not([inFullscreen]) {
+    .browserStack {
+        border-top-left-radius: var(--viewport-rounding) !important;
+        border-left: var(--divider-width) solid var(--divider-color) !important;
+        border-top: var(--divider-width) solid var(--divider-color) !important;
+        overflow: hidden !important;
+        background-color: transparent !important;
+    }
 
-.browserContainer {
-    background-color: var(--main-bg-color) !important;
-}
+    .browserContainer {
+        background-color: var(--main-bg-color) !important;
+    }
+} 
