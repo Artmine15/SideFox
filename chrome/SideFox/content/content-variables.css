@@ -6,5 +6,5 @@
     --theme-nav-btn-height: 32px;
 
     --theme-frame-bg: var(--main-bg-color);
-    --theme-toolbar-bg: rgb(44, 43, 50);
+    --theme-toolbar-bg: var(--main-bg-light-color);
 }

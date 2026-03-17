@@ -12,13 +12,6 @@
   margin-top: -41px !important;
 }
 
-/*
-#sidebar-splitter {
-  background-color: var(--divider-color) !important;
-  width: var(--divider-width) !important;
-  border: 0 !important;
-}
-  */
 #sidebar-splitter {
   display: none !important;
   border: 0 !important;
@@ -27,4 +20,3 @@
 #sidebar-header {
   display: none !important;
 }
-  

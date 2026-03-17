@@ -54,10 +54,12 @@
     
     /* audio icon */
     .Tab[data-pin="true"] > .body > .audio { 
+      position: absolute !important;
       background: transparent !important;
       box-shadow: none !important;
-      right: var(--audio-btn-round-margin) !important;
-      top: var(--audio-btn-round-margin) !important;
+      right: var(--general-margin) !important;
+      bottom: var(--general-margin) !important;
+      top: auto !important;
     }
 
     /* bigger favicon */
